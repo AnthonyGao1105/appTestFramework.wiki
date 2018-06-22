@@ -2,7 +2,7 @@ Welcome to the appTestFramework wiki!
 
 1. download appTestFramework project
 2. unzip to access the project
-3. user "mvn clean install" to genernate the appframework.jar
+3. use "mvn clean install" to genernate the appframework.jar
 4. create new test pom project and configure the pom file like that:
 
   <dependencies>
